@@ -45,7 +45,7 @@ Minutes was approved.
 3. Check the testing work
 4. Determine the tasks and the work divisions for the next iteration
 
-##Risks and Issues
+## Risks and Issues
 
 1. Uncertain about the specific requirements of some backlog items such as 'Handle card payment for booking (simulated)', deciding to ask the teacher in the next class
 
