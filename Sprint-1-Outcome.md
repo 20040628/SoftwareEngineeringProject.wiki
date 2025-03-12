@@ -1,4 +1,4 @@
-### sprint 1 outcomes
+# Sprint 1 outcomes
 
 - **Questionnaire Survey and Requirements Analysis**  
 - **Completed Database Design**  
