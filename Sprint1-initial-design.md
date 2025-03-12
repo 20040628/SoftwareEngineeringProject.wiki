@@ -1,6 +1,6 @@
 # Sprint1 Initial Design
 
-##UI Design
+## UI Design
 
 ### Client interface
 
