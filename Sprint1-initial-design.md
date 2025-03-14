@@ -5,9 +5,7 @@
 ### Client interface
 
 #### Register interface
-
 <img src="assets/1741789085846.png" width="300" alt="1741789085846">
-
 #### Login interface
 
 <img src="assets/1741789288608.png" width="300" alt="1741789288608">
