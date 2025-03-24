@@ -52,7 +52,7 @@ Minutes was approved.
 ## Actions Arising
 | Date | Action                              | Who                         | When       | Status    |
 |:------:|:-----------------------------------:|:---------------------------:|:----------:|:---------:|
-| 06/03/2025 | Complete back-end for these backlog items and write interface documentation: Handle card payment for booking (simulated),  Cancel booking,  View weekly income for rental options, Store booking confirmation and display on demand | Yixiao Ding, Jinqi Wang, Runqi Ge | 16/03/2025 | Outstanding |
+| 06/03/2025 | Complete back-end for these backlog items and write interface documentation: Cancel booking, Send Short feedback for issues/faults, Prioritise feedback(admin) | Yixiao Ding, Jinqi Wang, Runqi Ge | 16/03/2025 | Outstanding |
 | 06/03/2025 | Complete the front end page corresponding to the back end | Xinyue Wu, Xiyan Zhang | 16/03/2025 | Outstanding |
 | 06/03/2025 | Prepare the presentation | All group members | 9/03/2025 | Outstanding |
 
