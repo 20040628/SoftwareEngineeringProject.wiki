@@ -48,7 +48,8 @@
 
 ## 3. Risks and Issues
 
-1. Not clear about the part of feedback, what are the permissions of users and administrators to set the importance of feedback
+1. Not clear about the part of feedback, what are the permissions of users and administrators to set the importance of feedback.
+1. There are style problems in the front-end user app side and the administrator web page side, and it is necessary to unify the style and style to coordinate with the overall web page layout and theme.
 
 
 ---

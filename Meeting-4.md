@@ -33,6 +33,7 @@
 | 11 Mar 2025 | Complete the front end page corresponding to the back end    | Xinyue Wu, Xiyan Zhang            | 16 Mar 2025 | complete |
 | 11 Mar 2025 | Prepare the presentation                                     | All group members                 | 9 Mar 2025  | complete |
 
+
 ---
 
 ## 2. Discussion of Progress
@@ -48,7 +49,7 @@
 
 ## 3. Risks and Issues
 
-1. There are style problems in the front-end user app side and the administrator web page side, and it is necessary to unify the style and style to coordinate with the overall web page layout and theme
+None
 
 
 ---
@@ -59,6 +60,7 @@
 | 17 Mar 2025 | Send booking confirmation via email，Update e-scooter status from available to unavailable after booking | Yixiao Ding, Jinqi Wang,         | 26 Mar 2025 | Outstanding |
 | 17 Mar 2025 | Complete the front end page corresponding to the back end    | Xinyue Wu, Runqi Ge, Xiyan Zhang | 26 Mar 2025 | Outstanding |
 | 17 Mar 2025 | Complete the testing corresponding to the back end           | Runqi Ge                         | 26 Mar 2025 | Outstanding |
+
 
 ---
 
